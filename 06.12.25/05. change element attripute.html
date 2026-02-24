@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>THIS IS MAIN IMAGE</h4>
+    <img id="myImage" src="./animal img.jpg" alt="add image" width="300px" height="300px">
+    <br>
+    <button onclick="changeImage()">change image</button>
+    <button onclick="resetImage()">reset image</button>
+    <script>
+        function changeImage(){
+            const image=document.getElementById("myImage");
+            image.setAttribute('src','../animal3.jpg')
+        }
+        function resetImage(){
+            const image=document.getElementById("myImage");
+            image.setAttribute('src','../animal img.jpg')
+        }
+    </script>
+</body>
+</html>

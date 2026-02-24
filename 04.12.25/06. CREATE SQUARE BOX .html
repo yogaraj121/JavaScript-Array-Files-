@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 400px;
+            width: 400px;
+            background-color: rebeccapurple;
+            transition: 1s ; background-color: 3s;
+        }
+    </style>
+    <script>
+        function large(x) {
+            x.style.height = "200px"
+            x.style.width = "200px"
+            x.style.background = "red"
+            x.style.borderRadius = "50%"
+        }
+        function small(y) {
+            x.style.height = "400px"
+            x.style.width = "400px"
+            x.style.background = "blue"
+            x.style.baoderRadius = "0px"
+        }
+    </script>
+    
+</head>
+
+<body>
+
+    <div onmouseover="large(this)" onmouseout="small(this)"></div>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .photos{
+            height: 200px;
+            width: 200px;
+            display: flex;
+            transition: 1s;
+            gap: 20px;     
+        }
+        img {
+            height:200px;
+            width:200px;
+        }
+        /* using css style 
+        img:hover{
+            height: 400px;
+        }
+            */
+    </style>
+    <script>
+        function zoom(x){
+            x.style.height="400px"; 
+            x.style.width="400px";
+        }
+        function small(x){
+            x.style.height="200px"; 
+            x.style.width="200px";
+        }
+    </script>
+</head>
+<body>
+    <div class="photos">
+        <div>
+            <img src="./waterfall-clean-tourist-blue-flow-asian.jpg" onmouseover="zoom(this)" onmouseout="small(this)">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia tenetur quas ipsam obcaecati fugiat, natus deleniti unde inventore veniam reprehenderit!</p>
+        </div>
+        <div>
+            <img src="./landscape-snowy-mountain (1).jpg" onmouseover="zoom(this)" onmouseout="small(this)">
+            <p>ipsum, dolor sit amet consectetur adipisicing elit. Quia tenetur quas ipsam obcaecati fugiat, natus deleniti unde inventore veniam reprehenderit!</p>
+        </div>
+        <div>
+            <img src="./beautiful-shot-top-mountain.jpg" onmouseover="zoom(this)" onmouseout="small(this)">
+            <p>dolor sit amet consectetur adipisicing elit. Quia tenetur quas ipsam obcaecati fugiat, natus deleniti unde inventore veniam reprehenderit!</p>
+        </div>
+    </div>
+</body>
+</html>

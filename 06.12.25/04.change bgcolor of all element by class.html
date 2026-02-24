@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .color{
+            background-color: black;
+            color: #fff;
+            text-align: center;
+        }
+        p{
+            background-color: red;
+            color: #fff;
+            text-align: center;
+        }
+        button{
+            margin-left: 45%;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="color">HELLO WORLD</h1>
+    <p class="col">WELCOME YOGARAJ</p>
+    <button onclick="change()">change</button>
+    <script>
+        function change(){
+            const colors=document.getElementsByClassName("color");
+            colors[0].style.backgroundColor="red";
+            const coll=document.getElementsByClassName("col");
+            coll[0].style.backgroundColor="yellow";
+            coll[0].style.color="black";
+        }
+        
+
+    </script>
+</body>
+</html>

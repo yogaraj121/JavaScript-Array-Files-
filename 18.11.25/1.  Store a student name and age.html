@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var name = "Yogarj"
+        var age = 20
+        var tamil_mark = 35
+        var english_mark = 85
+        var maths_mark = 90
+        var total = tamil_mark + english_mark + maths_mark
+        var percentage = total / 3
+        var status = (tamil_mark > 35) && (english_mark > 35) && (maths_mark > 35) ? "Pass" : "Fail"
+        var Grade;
+        if (total > 400 && total == 500) {
+            Grade = "A"
+        }
+        else if (total > 300 && total <= 400) {
+            Grade = "B"
+        }
+        else if (total > 200 && total <= 300) {
+            Grade = "C"
+        }
+        else {
+            Grade = "D"
+        }
+
+
+        document.write("student name: " + name + "<br>")
+        document.write("student age: " + age + "<br>")
+        document.write("total mark: " + total + "<br>")
+        document.write("average mark: " + percentage + " % <br>")
+        document.write("student status: " + status + "<br>")
+        document.write("grade is  :  "  +Grade)
+
+
+
+    </script>
+</body>
+
+</html>
